@@ -43,6 +43,14 @@
     },
     {
       "class": "FeaturedPackageView",
+      "package": "com.kelvindass.mydigitalidbypass",
+      "packageName": "MyDigitalIDBypass",
+      "packageIcon": "https://imkelvindass.github.io/assets/package-icons/com-kelvindass-mydigitalidbypass-icon-1790595022.png",
+      "packageAuthor": "MyDigital Id V2.11.1",
+      "repoName": "KiLlErZoN3"
+    },
+    {
+      "class": "FeaturedPackageView",
       "package": "com.kelvin.glucosepro",
       "packageName": "Glucose Pro",
       "packageIcon": "https://imkelvindass.github.io/assets/package-icons/com-kelvin-glucosepro-icon-1795784102.png",
@@ -95,14 +103,6 @@
       "packageName": "GovBr JB Bypass",
       "packageIcon": "https://imkelvindass.github.io/assets/package-icons/com-kelvindass-govbrjbbypass-icon-1794652174.png",
       "packageAuthor": "Gov.br V3.9.0",
-      "repoName": "KiLlErZoN3"
-    },
-    {
-      "class": "FeaturedPackageView",
-      "package": "com.kelvin.glancereborn",
-      "packageName": "Glance Reborn",
-      "packageIcon": "https://imkelvindass.github.io/assets/package-icons/com-kelvin-glancereborn-icon-1792418922.png",
-      "packageAuthor": "Beautiful Lockscreen Notifications",
       "repoName": "KiLlErZoN3"
     }
   ]

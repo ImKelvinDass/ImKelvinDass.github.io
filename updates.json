@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-12-17T00:00:00+00:00",
+  "id": "com.kelvindass.mydigitalidbypass",
+  "name": "MyDigitalIDBypass",
+  "version": "3.0",
+  "notes": "Version 2.11.1",
+  "appVersion": "MyDigital Id V2.11.1",
+  "section": "Bypass",
+  "icon": "assets/package-icons/com-kelvindass-mydigitalidbypass-icon-1790595022.png",
+  "first": false
+ },
+ {
   "date": "2026-11-27T00:00:00+00:00",
   "id": "com.kelvin.glucosepro",
   "name": "Glucose Pro",
@@ -464,10 +475,10 @@
  {
   "date": "2026-10-23T00:00:00+00:00",
   "id": "com.kelvindass.mydigitalidbypass",
-  "name": "MyDigital Id JB Bypass",
+  "name": "MyDigitalIDBypass",
   "version": "2.0",
   "notes": "Version 2.10.0",
-  "appVersion": "MyDigital Id V2.10.0",
+  "appVersion": "",
   "section": "Bypass",
   "icon": "assets/package-icons/com-kelvindass-mydigitalidbypass-icon-1790595022.png",
   "first": true

@@ -794,22 +794,22 @@ MD5sum: 8957d7319b17e43e9541a86bb3eebd27
 SHA256: 002fabaa3fee71700d8532d55e7c2b768ed73a6017d07dad0fa2b8590682a71f
 
 Package: com.kelvindass.mydigitalidbypass
-Name: MyDigital Id JB Bypass
-Version: 2.0
+Name: MyDigitalIDBypass
+Version: 3.0
 Architecture: iphoneos-arm64
 Section: Bypass
 Author: KiLlErZoN3
 Maintainer: Kelvin
 Depends: mobilesubstrate (>= 0.9.5000)
-Description: Jailbreak Detection Bypass · MyDigital Id V2.10.0
+Description: Jailbreak Detection Bypass · MyDigital Id V2.11.1
 Installed-Size: 76
 Depiction: https://imkelvindass.github.io/package.html?id=com.kelvindass.mydigitalidbypass
 SileoDepiction: https://imkelvindass.github.io/depictions/com.kelvindass.mydigitalidbypass.json
 Icon: https://imkelvindass.github.io/assets/package-icons/com-kelvindass-mydigitalidbypass-icon-1790595022.png
-Filename: debs/com.kelvindass.mydigitalidbypass_2.0_iphoneos-arm64.deb
-Size: 5780
-MD5sum: 128ffe4e506f039ce33caf82558a4ffc
-SHA256: e8a9b417677ceb0eb227b7d89083731d575e7018785b4d805ce486193c17d56c
+Filename: debs/com.kelvindass.mydigitalidbypass_3.0_iphoneos-arm64.deb
+Size: 8388
+MD5sum: 3d77f680d3b054cd97a3d6d51b5e586b
+SHA256: a959376e04df34f32c225e614c518f5a1fa7656d47b789f21dd96652bf832ae1
 
 Package: com.kelvindass.outlooklocaldetectionbypass
 Name: Outlook JB Bypass

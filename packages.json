@@ -1275,20 +1275,25 @@
   },
   {
     "id": "com.kelvindass.mydigitalidbypass",
-    "name": "MyDigital Id JB Bypass",
-    "version": "2.0",
+    "name": "MyDigitalIDBypass",
+    "version": "3.0",
     "architecture": "iphoneos-arm64",
     "author": "KiLlErZoN3",
     "section": "Bypass",
     "depends": "mobilesubstrate (>= 0.9.5000)",
     "summary": "Jailbreak Detection Bypass",
-    "filename": "debs/com.kelvindass.mydigitalidbypass_2.0_iphoneos-arm64.deb",
-    "size": 5780,
-    "uploadedAt": "2026-10-08T17:39:09+00:00",
+    "filename": "debs/com.kelvindass.mydigitalidbypass_3.0_iphoneos-arm64.deb",
+    "size": 8388,
+    "uploadedAt": "2026-12-17T04:53:16.342054+00:00",
     "appStoreURL": "https://apps.apple.com/app/mydigital-id/id1435289143",
-    "appVersion": "MyDigital Id V2.10.0",
-    "changelog": "Version 2.10.0",
+    "appVersion": "MyDigital Id V2.11.1",
+    "changelog": "Version 2.11.1",
     "changelogHistory": [
+      {
+        "date": "17 Dec 2026",
+        "notes": "Version 2.11.1",
+        "version": "3.0"
+      },
       {
         "date": "23 Oct 2026",
         "notes": "Version 2.10.0",

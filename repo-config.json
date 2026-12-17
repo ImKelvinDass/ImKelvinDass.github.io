@@ -1018,9 +1018,14 @@
     },
     "com.kelvindass.mydigitalidbypass" : {
       "appStoreURL" : "https://apps.apple.com/app/mydigital-id/id1435289143",
-      "appVersion" : "MyDigital Id V2.10.0",
-      "changelog" : "Version 2.10.0",
+      "appVersion" : "MyDigital Id V2.11.1",
+      "changelog" : "Version 2.11.1",
       "changelogHistory" : [
+        {
+          "date" : "17 Dec 2026",
+          "notes" : "Version 2.11.1",
+          "version" : "3.0"
+        },
         {
           "date" : "23 Oct 2026",
           "notes" : "Version 2.10.0",

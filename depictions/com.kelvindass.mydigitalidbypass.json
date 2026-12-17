@@ -16,7 +16,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "App version",
-     "text": "MyDigital Id V2.10.0"
+     "text": "MyDigital Id V2.11.1"
     },
     {
      "class": "DepictionTableTextView",
@@ -26,7 +26,7 @@
     {
      "class": "DepictionTableTextView",
      "title": "Version",
-     "text": "2.0"
+     "text": "3.0"
     },
     {
      "class": "DepictionTableTextView",
@@ -71,6 +71,19 @@
    "tabname": "Changelog",
    "class": "DepictionStackView",
    "views": [
+    {
+     "class": "DepictionHeaderView",
+     "title": "v3.0"
+    },
+    {
+     "class": "DepictionSubheaderView",
+     "title": "17 Dec 2026"
+    },
+    {
+     "class": "DepictionMarkdownView",
+     "markdown": "Version 2.11.1",
+     "useSpacing": true
+    },
     {
      "class": "DepictionHeaderView",
      "title": "v2.0"

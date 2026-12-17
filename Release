@@ -6,14 +6,14 @@ Codename: kelvin
 Architectures: iphoneos-arm64 arm64
 Components: main
 Description: iOS tweaks by KiLlErZoN3
-Date: Fri, 27 Nov 2026 12:56:46 UTC
+Date: Thu, 17 Dec 2026 04:53:45 UTC
 MD5Sum:
- 2d468fe2c885327476ff5ef15aad1e55 50455 Packages
- 5d3fb83894bf6774d7923cf04cff22ca 9966 Packages.gz
- 0b94acf1668d8d6d283f5ddd3ab1e6ea 8879 Packages.bz2
- cf68cb9d943e0b502f036e4c67dd284b 9036 Packages.xz
+ 4f64eea0ee893a42550ef2fbb6f6fa91 50450 Packages
+ e35fc71c2f29b450e0c3598a3971f38f 9972 Packages.gz
+ eb43a1505f35024ddd6a8068bd258eec 8887 Packages.bz2
+ 0ef5f21b063792ee524b63a1a178707c 9048 Packages.xz
 SHA256:
- db0664bd0aa2cbdbe3e0b5d75783bae6f454d94488137a97127dedc11632bf8f 50455 Packages
- 7bf42e96ccdb1b1e9e2e29ff38285878aa4eb3dfee3a6d006141e9c61a0f4114 9966 Packages.gz
- 55da14486e752234673bed9028b04a5de8fec76ce748404fee9b8e39e2db7814 8879 Packages.bz2
- c564428a5e31128dfdb0861968e62262644d65732585d4ec0cad43e727181ced 9036 Packages.xz
+ abb7f0cc59edcf9c8e72cf2a2ba7668d203c07e9a479f30e772d686640e245ab 50450 Packages
+ 7b7fb52ddf614eb6821910bb8c60f95a9afb8e2eb427916db988ac524a16305f 9972 Packages.gz
+ da98501c4116c87fc64a647424e06838f57c520aac205c419c3cf878e2b8f486 8887 Packages.bz2
+ 00810f430a3bfe473965136f8c135b97ffde7eeb354c01b77abaa3568b7f3cf8 9048 Packages.xz
